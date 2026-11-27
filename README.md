@@ -86,7 +86,9 @@ A. 됩니다. iPhone·Android 브라우저에서 가로 넘침 없이 동작하�
 
 ## 주제
 
-`commission` · `illustrator` · `korean` · `free-tool` · `calculator` · `watermark` · `freelancer` · `artist-tools`
+`commission` · `illustrator` · `korean` · `calculator` · `free-tools-online`
+
+_깃허브 Topics 에 실제로 지정된 태그입니다. 그 밖에 이 저장소가 다루는 말: free tool, watermark, freelancer, artist tools._
 
 ## 만든 사람
 
